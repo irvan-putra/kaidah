@@ -30,4 +30,6 @@ Read the practices, copy the ones that fit, and change the rest. Open an issue o
 
 ---
 
+The work on this repository is tracked in its [issues](https://github.com/irvan-putra/kaidah/issues).
+
 Built with AI assistance (Instinct and others). Not everything has been reviewed by Irvan.
