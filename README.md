@@ -36,7 +36,6 @@ The work on this repository is tracked in its [issues](https://github.com/irvan-
 
 Open work, grouped by area. Each line is one issue and the issue holds the detail.
 
-- [Mutation testing: mutmut, the gate and the first measurement](https://github.com/irvan-putra/kaidah/issues/1)
 
 
 Built with AI assistance (Instinct and others). Not everything has been reviewed by Irvan.
